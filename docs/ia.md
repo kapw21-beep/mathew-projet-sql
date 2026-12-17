@@ -53,6 +53,16 @@ COUNT(s.debut) vaut zéro lorsque la séance est absente, contrairement à COUNT
 
 ## Vérification personnelle à compléter après exécution
 
-- Résultat obtenu avec la première requête : à renseigner après exécution.
-- Résultat obtenu avec la requête corrigée : à renseigner après exécution.
-- Décision personnelle et justification : à renseigner.
+- Résultat obtenu avec la première requête : seulement
+  3 cinémas apparaissent. Le Studio est absent.
+
+- Résultat obtenu avec la requête corrigée : les 4
+  cinémas apparaissent. Le Studio affiche 0 séance
+  et un prix moyen NULL.
+
+- Décision personnelle et justification : je garde
+  la requête corrigée car le filtre dans WHERE
+  supprimait les cinémas sans séance. En mettant
+  le filtre dans ON, tous les cinémas sont conservés.
+  J'ai vérifié les deux requêtes sur PostgreSQL
+  avec Docker et les données de seed.sql.
